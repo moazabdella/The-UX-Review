@@ -1,0 +1,935 @@
+@media (max-width: 767.98px) {
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+
+  .Container,
+  .Container-2,
+  .Container-Page-3,
+  .Container-Page-4,
+  .Container-Page-Footer,
+  .Line-Footer {
+    width: 90%;
+  }
+
+  .Container {
+    padding-top: 100px;
+  }
+
+  .Container-Page-1 {
+    padding-bottom: 40px;
+  }
+
+  .Nav-Bar {
+    width: 90%;
+    height: 60px;
+    top: 15px;
+    left: 5%;
+    transform: none;
+    padding: 8px 12px;
+    border-radius: 15px;
+  }
+
+  .The-UX-Review {
+    font-size: 16px;
+  }
+
+  .The-UX-Review h2 {
+    margin: 0;
+    font-size: 20px;
+  }
+
+  .Link-in-Nav-Bar,
+  .SUBSCRIB-NOW {
+    display: none;
+  }
+
+  .Menu-Button {
+    display: flex;
+    width: 42px;
+    height: 42px;
+    border: 3px solid #000;
+    background-color: #fff;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+  }
+
+  .Page-1 {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+  }
+
+  .TRENDING-NOW {
+    width: 100%;
+  }
+
+  .TRENDING {
+    font-size: 13px;
+    padding: 7px 12px;
+  }
+
+  .BRUTAL {
+    margin-bottom: 20px;
+  }
+
+  .TRENDING-NOW .BRUTAL span {
+    font-size: 46px;
+    line-height: 0.95;
+  }
+
+  .unfiltered {
+    width: 100%;
+    font-size: 16px;
+    line-height: 1.5;
+    padding: 14px;
+    margin-bottom: 24px;
+  }
+
+  .START-and-WATCH {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+  }
+
+  .START-and-WATCH > a {
+    width: 50%;
+  }
+
+  .START-READING,
+  .WATCH-INTRO {
+    width: 100%;
+    min-height: 55px;
+    padding: 10px 6px;
+    gap: 6px;
+    font-size: 13px;
+    border-width: 3px;
+    box-shadow: 4px 4px 0 #000;
+  }
+
+  .START-and-WATCH img {
+    width: 16px;
+    height: 16px;
+  }
+
+  .FEATURED {
+    width: 100%;
+    margin-top: 50px;
+    padding-bottom: 20px;
+  }
+
+  .FEATURED-top-Photo {
+    top: -15px;
+    left: auto;
+    right: 10px;
+    padding: 6px 10px;
+    font-size: 11px;
+    border-width: 3px;
+    box-shadow: 4px 4px 0 #000;
+  }
+
+  .Photo-in-Hero {
+    width: 100%;
+  }
+
+  .Photo-in-Hero img {
+    width: 100%;
+    height: auto;
+    border-width: 3px;
+    box-shadow: 5px 5px 0 #000;
+  }
+
+  .Container-Page-2 {
+    padding-bottom: 40px;
+  }
+
+  .Container-2 {
+    display: flex;
+    flex-direction: column;
+    width: 90%;
+  }
+
+  .LATEST-ARTICLES {
+    width: 100%;
+  }
+
+  .LATEST-and-FRESH {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .LATEST-and-FRESH h3 {
+    font-size: 34px;
+    margin-bottom: 0;
+  }
+
+  .LATEST-and-FRESH .FRESH-CONTENT {
+    font-size: 12px;
+    padding: 7px 12px;
+    margin-bottom: 20px;
+  }
+
+  .Main-Card {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: 18px;
+    gap: 20px;
+    margin-bottom: 25px;
+    border-width: 3px;
+    box-shadow: 4px 4px 0 #000;
+  }
+
+  .Photo-in-Card {
+    width: 100%;
+  }
+
+  .Photo-in-Card img {
+    width: 100%;
+    height: auto;
+  }
+
+  .Photo-in-Card > span {
+    top: -12px;
+    right: -7px;
+    font-size: 10px;
+    padding: 4px 9px;
+    border-width: 2px;
+  }
+
+  .Content-Card {
+    width: 100%;
+  }
+
+  .Content-Card h4 {
+    font-size: 22px;
+    line-height: 1.2;
+    margin: 16px 0;
+  }
+
+  .Content-Card > p {
+    font-size: 15px;
+    line-height: 1.5;
+    margin-bottom: 20px;
+  }
+
+  .Content-Card .TECH-in-Photo,
+  .Content-Card .DESIGN-in-Photo,
+  .Content-Card .CULTURE-in-Photo {
+    font-size: 10px;
+    padding: 4px 9px;
+    border-width: 2px;
+    box-shadow: 2px 2px 0 #000;
+  }
+
+  .Icon-in-Card {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 10px 15px;
+  }
+
+  .Icon-in-Card > span {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+
+  .Icon-in-Card img {
+    width: 15px;
+    height: 15px;
+  }
+
+  .Icon-in-Card p {
+    font-size: 9px;
+    margin: 0;
+  }
+
+  .LOAD-MORE-ARTICLES {
+    width: 100%;
+    padding: 13px 15px;
+    font-size: 14px;
+    text-align: center;
+    box-shadow: 4px 4px 0 #000;
+  }
+
+  .CATEGORIES {
+    width: 100%;
+    position: static;
+    margin-top: 20px;
+  }
+
+  .Card-left-1,
+  .Card-left-2 {
+    width: 100%;
+    padding: 20px;
+    margin-top: 25px;
+    margin-bottom: 25px;
+    border-width: 3px;
+    box-shadow: 4px 4px 0 #000;
+  }
+
+  .Card-left-1 h4,
+  .Card-left-2 h4 {
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+
+  .The-Death,
+  .Design-System,
+  .Digital-Rebellion {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+
+  .The-Death h5,
+  .Design-System h5,
+  .Digital-Rebellion h5 {
+    font-size: 15px;
+  }
+
+  .The-Death p,
+  .Design-System p,
+  .Digital-Rebellion p {
+    font-size: 12px;
+  }
+
+  .Number-in-Card .Card-1,
+  .Number-in-Card-2 .Card-2,
+  .Number-in-Card-3 .Card-3 {
+    font-size: 28px;
+    margin-right: 12px;
+  }
+
+  .Card-left-2 a span {
+    width: 100%;
+    padding: 10px 12px;
+    margin-bottom: 10px;
+  }
+
+  .Page-3 {
+    padding-block: 50px;
+  }
+
+  .Container-Page-3 {
+    width: 90%;
+  }
+
+  .MEET-THE-AUTHORS h3 {
+    font-size: 34px;
+    line-height: 1.1;
+  }
+
+  .MEET-THE-AUTHORS p {
+    font-size: 15px;
+  }
+
+  .Line-bottom,
+  .Line-bottom-2 {
+    width: 100px;
+    height: 7px;
+  }
+
+  .All-Card-in-MEET-THE-AUTHORS {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    margin-top: 35px;
+  }
+
+  .All-Card-in-MEET-THE-AUTHORS .Card-1-in-MEET {
+    width: 100%;
+    padding: 25px 20px;
+    border-width: 3px;
+    box-shadow: 5px 5px 0 #000;
+  }
+
+  .All-Card-in-MEET-THE-AUTHORS img.avatar {
+    width: 45%;
+  }
+
+  .All-Card-in-MEET-THE-AUTHORS .Card-1-in-MEET h4 {
+    font-size: 25px;
+  }
+
+  .All-Card-in-MEET-THE-AUTHORS .Card-1-in-MEET p {
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  .Icons-in-Card-in-MEET {
+    gap: 10px;
+  }
+
+  .Icons-in-Card-in-MEET div {
+    width: 42px;
+    height: 42px;
+  }
+
+  .Page-4 {
+    padding-block: 50px;
+  }
+
+  .Container-Page-4 {
+    width: 90%;
+    padding: 0;
+  }
+
+  .Content-in-Page-4 {
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+  }
+
+  .BECOME-PART,
+  .Card-in-Page-4 {
+    width: 100%;
+  }
+
+  .BECOME-PART {
+    text-align: left;
+  }
+
+  .BECOME-PART h4 {
+    font-size: 28px;
+    line-height: 1.2;
+    margin-bottom: 22px;
+  }
+
+  .BECOME-PART > p {
+    font-size: 15px;
+    line-height: 1.5;
+    padding: 14px;
+    margin-bottom: 25px;
+  }
+
+  .BECOME-PART .Exclusive-Weekly {
+    margin-bottom: 18px;
+  }
+
+  .BECOME-PART .Weekly-brutal {
+    font-size: 14px;
+    line-height: 1.4;
+  }
+
+  .BECOME-PART .image-in-Weekly-brutal-1,
+  .BECOME-PART .image-in-Weekly-brutal-2,
+  .BECOME-PART .image-in-Weekly-brutal-3,
+  .BECOME-PART .image-in-Weekly-brutal-4 {
+    width: 40px;
+    height: 40px;
+    min-width: 40px;
+    padding: 8px;
+    margin-right: 12px;
+  }
+
+  .BECOME-PART .image-in-Weekly-brutal img {
+    width: 24px;
+    height: 24px;
+  }
+
+  .BECOME-PART .rocket-and-JOIN-NOW {
+    width: 100%;
+    padding: 16px 15px;
+    font-size: 16px;
+    justify-content: center;
+  }
+
+  .BECOME-PART .rocket-and-JOIN-NOW img {
+    width: 22px;
+    height: 22px;
+  }
+
+  .Card-in-Page-4 {
+    padding: 25px 18px 5px;
+    border-width: 3px;
+    box-shadow: 4px 4px 0 #000;
+  }
+
+  .Card-in-Page-4 h5 {
+    font-size: 24px;
+    margin-bottom: 22px;
+  }
+
+  .Card-in-Page-4 .Paragraf-in-Card-Page-4 {
+    padding: 14px;
+    margin-bottom: 20px;
+    border-width: 2px;
+  }
+
+  .Card-in-Page-4 .Paragraf-in-Card-Page-4 p {
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  .Card-in-Page-4 .Text-and-Photo .Photo {
+    width: 42px;
+    height: 42px;
+    min-width: 42px;
+    margin-right: 12px;
+  }
+
+  .Card-in-Page-4 .Text-Senior .Text-Mark {
+    font-size: 15px;
+  }
+
+  .Card-in-Page-4 .Text-Senior .Senior-Designe {
+    font-size: 11px;
+  }
+
+  .Page-Footer {
+    width: 100%;
+  }
+
+  .Page-Footer .Container-Page-Footer {
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+    padding: 50px 0;
+  }
+
+  .Page-Footer .Container-Page-Footer .THE-UX-REVIEW,
+  .Page-Footer .Container-Page-Footer .CATEGORIES-in-Footer,
+  .Page-Footer .Container-Page-Footer .NEWSLETTER {
+    width: 100%;
+  }
+
+  .Page-Footer .pen-in-REVIEW h1 {
+    font-size: 24px;
+  }
+
+  .Page-Footer .pen-in-REVIEW span {
+    width: 50px;
+    height: 50px;
+  }
+
+  .Page-Footer .THE-UX-REVIEW p,
+  .Page-Footer .NEWSLETTER p {
+    font-size: 15px;
+    line-height: 1.5;
+  }
+
+  .Page-Footer .CATEGORIES-in-Footer h4,
+  .Page-Footer .NEWSLETTER h4 {
+    font-size: 21px;
+  }
+
+  .Page-Footer .CATEGORIES-in-Footer a {
+    font-size: 15px;
+    margin-bottom: 15px;
+  }
+
+  .Page-Footer .NEWSLETTER input,
+  .Page-Footer .NEWSLETTER div {
+    font-size: 15px;
+    padding: 13px;
+  }
+
+  .Page-Footer .Line-Footer {
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 25px 0;
+  }
+
+  .Page-Footer .Line-Footer p {
+    font-size: 12px;
+    margin: 0;
+  }
+
+  .Page-Footer .link-in-Footer {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 20px;
+  }
+
+  .Page-Footer .link-in-Footer a {
+    font-size: 11px;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 991.98px) {
+  .Container,
+  .Container-2,
+  .Container-Page-3,
+  .Container-Page-4,
+  .Container-Page-Footer,
+  .Line-Footer {
+    width: 90%;
+  }
+
+  .Nav-Bar {
+    width: 90%;
+  }
+
+  .Link-in-Nav-Bar ul {
+    gap: 10px;
+  }
+
+  .Link-in-Nav-Bar ul a {
+    font-size: 11px;
+  }
+
+  .Nav-Bar img {
+    width: 10px;
+    height: 10px;
+  }
+
+  .SUBSCRIB-NOW {
+    padding: 7px 10px;
+    font-size: 11px;
+  }
+
+  .Page-1 {
+    gap: 25px;
+  }
+
+  .TRENDING-NOW {
+    width: 48%;
+  }
+
+  .TRENDING-NOW .BRUTAL span {
+    font-size: 50px;
+  }
+
+  .unfiltered {
+    font-size: 17px;
+  }
+
+  .START-and-WATCH {
+    gap: 10px;
+  }
+
+  .START-READING,
+  .WATCH-INTRO {
+    font-size: 13px;
+    padding: 12px 14px;
+  }
+
+  .FEATURED {
+    width: 48%;
+  }
+
+  .Photo-in-Hero img {
+    height: auto;
+  }
+
+  .Container-2 {
+    gap: 25px;
+  }
+
+  .LATEST-ARTICLES {
+    width: 65%;
+  }
+
+  .CATEGORIES {
+    width: 32%;
+  }
+
+  .LATEST-and-FRESH h3 {
+    font-size: 32px;
+  }
+
+  .LATEST-and-FRESH .FRESH-CONTENT {
+    font-size: 10px;
+    padding: 6px 8px;
+  }
+
+  .Main-Card {
+    padding: 18px;
+    gap: 15px;
+  }
+
+  .Photo-in-Card {
+    width: 30%;
+  }
+
+  .Content-Card {
+    width: 70%;
+  }
+
+  .Content-Card h4 {
+    font-size: 18px;
+    margin: 14px 0;
+  }
+
+  .Content-Card > p {
+    font-size: 13px;
+  }
+
+  .Icon-in-Card {
+    flex-wrap: wrap;
+    gap: 7px;
+  }
+
+  .Icon-in-Card p {
+    font-size: 8px;
+  }
+
+  .Icon-in-Card img {
+    width: 13px;
+    height: 13px;
+  }
+
+  .Card-left-1,
+  .Card-left-2 {
+    padding: 18px;
+  }
+
+  .Card-left-1 h4,
+  .Card-left-2 h4 {
+    font-size: 22px;
+  }
+
+  .The-Death h5,
+  .Design-System h5,
+  .Digital-Rebellion h5 {
+    font-size: 13px;
+  }
+
+  .The-Death p,
+  .Design-System p,
+  .Digital-Rebellion p {
+    font-size: 10px;
+  }
+
+  .Number-in-Card .Card-1,
+  .Number-in-Card-2 .Card-2,
+  .Number-in-Card-3 .Card-3 {
+    font-size: 28px;
+  }
+
+  .Container-Page-3,
+  .Container-Page-4 {
+    width: 90%;
+  }
+
+  .All-Card-in-MEET-THE-AUTHORS {
+    gap: 15px;
+  }
+
+  .All-Card-in-MEET-THE-AUTHORS .Card-1-in-MEET {
+    width: 32%;
+    padding: 20px 14px;
+  }
+
+  .All-Card-in-MEET-THE-AUTHORS img.avatar {
+    width: 45%;
+  }
+
+  .All-Card-in-MEET-THE-AUTHORS .Card-1-in-MEET h4 {
+    font-size: 20px;
+  }
+
+  .All-Card-in-MEET-THE-AUTHORS .Card-1-in-MEET p {
+    font-size: 12px;
+  }
+
+  .Content-in-Page-4 {
+    gap: 20px;
+  }
+
+  .BECOME-PART,
+  .Card-in-Page-4 {
+    width: 48%;
+  }
+
+  .BECOME-PART h4 {
+    font-size: 25px;
+  }
+
+  .BECOME-PART > p {
+    font-size: 14px;
+  }
+
+  .BECOME-PART .Weekly-brutal {
+    font-size: 13px;
+  }
+
+  .BECOME-PART .rocket-and-JOIN-NOW {
+    font-size: 15px;
+    padding: 16px;
+  }
+
+  .Card-in-Page-4 {
+    padding: 25px 18px 5px;
+  }
+
+  .Card-in-Page-4 h5 {
+    font-size: 22px;
+  }
+
+  .Card-in-Page-4 .Paragraf-in-Card-Page-4 p {
+    font-size: 13px;
+  }
+
+  .Page-Footer .Container-Page-Footer {
+    width: 90%;
+    gap: 25px;
+    padding: 60px 0;
+  }
+
+  .Page-Footer .Container-Page-Footer .THE-UX-REVIEW {
+    width: 38%;
+  }
+
+  .Page-Footer .Container-Page-Footer .CATEGORIES-in-Footer {
+    width: 20%;
+  }
+
+  .Page-Footer .Container-Page-Footer .NEWSLETTER {
+    width: 35%;
+  }
+
+  .Page-Footer .THE-UX-REVIEW p,
+  .Page-Footer .NEWSLETTER p {
+    font-size: 13px;
+  }
+
+  .Page-Footer .Line-Footer {
+    width: 90%;
+  }
+
+  .Page-Footer .Line-Footer p {
+    font-size: 12px;
+  }
+
+  .Page-Footer .link-in-Footer {
+    gap: 15px;
+  }
+
+  .Page-Footer .link-in-Footer a {
+    font-size: 11px;
+  }
+}
+
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  .Container,
+  .Container-2,
+  .Container-Page-3,
+  .Container-Page-4,
+  .Container-Page-Footer,
+  .Line-Footer {
+    width: 90%;
+  }
+
+  .Nav-Bar {
+    width: 85%;
+  }
+
+  .TRENDING-NOW {
+    width: 48%;
+  }
+
+  .TRENDING-NOW .BRUTAL span {
+    font-size: 62px;
+  }
+
+  .FEATURED {
+    width: 48%;
+  }
+
+  .Container-2 {
+    gap: 25px;
+  }
+
+  .LATEST-ARTICLES {
+    width: 67%;
+  }
+
+  .CATEGORIES {
+    width: 30%;
+  }
+
+  .Main-Card {
+    padding: 25px;
+    gap: 20px;
+  }
+
+  .Photo-in-Card {
+    width: 30%;
+  }
+
+  .Content-Card {
+    width: 70%;
+  }
+
+  .Content-Card h4 {
+    font-size: 21px;
+  }
+
+  .Content-Card > p {
+    font-size: 15px;
+  }
+
+  .Icon-in-Card {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .Icon-in-Card p {
+    font-size: 11px;
+  }
+
+  .Container-Page-3,
+  .Container-Page-4 {
+    width: 90%;
+  }
+
+  .All-Card-in-MEET-THE-AUTHORS .Card-1-in-MEET {
+    padding: 25px 18px;
+  }
+
+  .All-Card-in-MEET-THE-AUTHORS .Card-1-in-MEET h4 {
+    font-size: 24px;
+  }
+
+  .All-Card-in-MEET-THE-AUTHORS .Card-1-in-MEET p {
+    font-size: 14px;
+  }
+
+  .BECOME-PART h4 {
+    font-size: 30px;
+  }
+
+  .BECOME-PART > p {
+    font-size: 17px;
+  }
+
+  .Card-in-Page-4 {
+    padding: 30px 25px 8px;
+  }
+
+  .Card-in-Page-4 h5 {
+    font-size: 26px;
+  }
+
+  .Card-in-Page-4 .Paragraf-in-Card-Page-4 p {
+    font-size: 15px;
+  }
+
+  .Page-Footer .Container-Page-Footer {
+    width: 90%;
+  }
+
+  .Page-Footer .Line-Footer {
+    width: 90%;
+  }
+}
